@@ -58,6 +58,13 @@
 
 ---
 
+### **` PASSO 7`**
+> Busque nos arquivos do computador a pasta que comporta a o código, clique na pasta com botão direito e selecione abrir, e depois escolha um buscador de sua escolha. E faça o teste
+> > ![imagem](https://github.com/kung332/CADJS/assets/125404332/3ff01730-cb27-4362-b499-ff043a6d35c3)
+> > ![img2](https://github.com/kung332/CADJS/assets/125404332/20597915-f527-4970-b53e-413c4ee154cb)
+
+
+---
 
 
 
