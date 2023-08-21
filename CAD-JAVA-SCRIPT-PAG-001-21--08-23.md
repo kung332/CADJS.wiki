@@ -31,4 +31,35 @@
 
 ---
 
+### **` PASSO 4`**
+> TRANSCREVA O CÓDIGO A SEGUIR, DENTRO DO _body_
+> O código remete a criação de um botão e textos com nomenclaturas a serem usadas mais a frente 
+> > ![imagem 1- passo 4](https://github.com/kung332/CADJS/assets/125404332/d6fb8fbb-e1a9-4919-acf6-aaadfcc7b523)
+
+---
+
+### **` PASSO 5`**
+> Junto ao index, crie mais um documento e dê-lhe o nome de _script.js_ e depois conecte os documentos através do código, que ira como, sendo sempre, o última linha antes de fechar o body
+> > ![imagem 1 - passo 5](https://github.com/kung332/CADJS/assets/125404332/00fdd9bc-0d25-4f2b-9a83-cfe157fc7717)
+> > ![imagem 2 - passo 5](https://github.com/kung332/CADJS/assets/125404332/0ec47c37-9d51-40f2-a935-a37405ab9d9d)
+
+---
+
+### **` PASSO 5`**
+> Junto ao index, crie mais um documento e dê-lhe o nome de _script.js_ e depois conecte os documentos através do código, que ira como, sendo sempre, o última linha antes de fechar o body
+> > ![imagem 1 - passo 5](https://github.com/kung332/CADJS/assets/125404332/00fdd9bc-0d25-4f2b-9a83-cfe157fc7717)
+> > ![imagem 2 - passo 5](https://github.com/kung332/CADJS/assets/125404332/0ec47c37-9d51-40f2-a935-a37405ab9d9d)
+
+---
+
+### **` PASSO 6`**
+> Clique no documento e dentro coloque o código. Ele faz uma ligação com a função criada no botão e na segunda linha está presente na ação que ao clicar no botão, retornar uma mensagem
+> > ![imagem 1 - passo 6](https://github.com/kung332/CADJS/assets/125404332/1e3b5290-8132-4d05-9485-af2afbc07e49)
+
+---
+
+
+
+
+
 
